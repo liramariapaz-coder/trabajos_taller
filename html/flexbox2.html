@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEXBOX</title>
+
+    <style>
+        body{
+             background-color: beige;
+             display: flex;
+             justify-content:center;
+             align-items: center;
+             height: 100vh;
+              margin: 0;
+              padding: 0;
+        }
+        .cajagrande{
+             background-color: rgb(189, 151, 160);
+             color: rgb(218, 204, 215);
+             width: 600px;
+             height: 600px;
+            }
+            .fila1{
+                display: flex;
+                justify-content: flex-end;
+            }
+        
+            .fila2{
+                display: flex;
+                justify-content: center;
+            }
+            .fila3{
+                display: flex;
+                justify-content: flex-start;
+            }
+            .caja2{
+             background-color: rgb(0, 0, 0);
+             width: 200px;
+             height: 200px;
+             display:flex;
+             justify-content: flex-end;
+             margin: 0;
+             padding: 0;
+             
+         
+            }
+        .caja3{
+          
+             background-color: rgb(0, 0, 0);
+             width: 200px;
+             height: 200px;
+              display:flex;
+             justify-content: center;
+             margin: 0;
+             padding: 0;
+            
+            }
+         .caja4{
+            background-color: rgb(0, 0, 0);
+            width: 200px;
+            height: 200px;
+             display:flex;
+             justify-content: flex-start;
+             margin: 0;
+             padding: 0;
+            
+            }
+    </style>
+ <body>
+     <div class="cajagrande">
+          
+        <div class="fila1"> 
+            <div class="caja2"></div>
+           
+        </div>
+
+        <div class="fila2"> 
+             <div class="caja3"></div>
+            
+        </div>
+
+        <div class="fila3">
+            <div class="caja4"></div>
+           
+        </div>
+
+     </div>
+  </body>
+   
+</head>
+   
+</html>

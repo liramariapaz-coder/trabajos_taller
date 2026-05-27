@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEXBOX</title>
+
+    <style>
+        body {
+            background-color: beige;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .cajagrande {
+            background-color: rgb(189, 151, 160);
+            width: 600px;
+            height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            padding: 20px;
+        }
+
+        .fila1,
+        .fila2,
+        .fila3 {
+            display: flex;
+        }
+
+        .fila1 {
+            justify-content: flex-end;
+        }
+
+        .fila2 {
+            justify-content: center;
+        }
+
+        .fila3 {
+            justify-content: flex-start;
+        }
+
+        .caja {
+            background-color: black;
+            width: 200px;
+            height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cajagrande">
+
+        <div class="fila1">
+            <div class="caja"></div>
+        </div>
+
+        <div class="fila2">
+            <div class="caja"></div>
+        </div>
+
+        <div class="fila3">
+            <div class="caja"></div>
+        </div>
+
+    </div>
+</body>
+</html>

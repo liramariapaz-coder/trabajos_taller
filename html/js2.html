@@ -1,0 +1,43 @@
+ <!DOCTYPE html>
+ <html lang="es">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+            width:300px ;
+            height: 100px;
+            background-color: rgb(46, 108, 223);
+            border-radius: 10px;
+            cursor: pointer;   
+            
+        }
+        button:hover{
+            background-color: rgb(46, 108, 223);
+            color: white;
+        }
+  
+    </style>
+ </head>
+ <body>
+    <button id="btn_saludar">saludar</button>
+    <button id="btn_hola">saludar</button>
+    <p id="saludo">Hola</p>
+    <script>
+       const boton = document.getElementById 
+       ("btn_saludar"); 
+
+       const saludo = document.getElementById("saludo");
+       boton.addEventListener("click", function() {
+        
+        saludo.textContent ="chau";
+       })
+       const boton2 = document.getElementById("btn_hola");
+         boton2.addEventListener("click", function() {
+          saludo.textContent = "hola";
+         })
+    </script>   
+ </body>
+
+ 
